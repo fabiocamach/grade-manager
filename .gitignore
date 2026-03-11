@@ -1,0 +1,4 @@
+grades.db
+__pycache__/
+*.pyc
+class_report.csv
